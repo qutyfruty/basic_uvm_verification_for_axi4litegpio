@@ -1,0 +1,32 @@
+# --- Vivado & Verilog Simulation ---
+*.log
+*.jou
+*.pb
+*.str
+*.backup
+*.vdi
+*.vdm
+*.vpp
+*.exe
+
+# --- Foldere de simulare ---
+xsim.dir/
+.Xil/
+hd_visual/
+work/
+obj_dir/
+
+# --- Artifacte de compilare/sintetizare ---
+*.o
+*.obj
+*.so
+*.dll
+
+# --- Fișiere specifice VS Code sau OS ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Altele ---
+*.swp
+*~
